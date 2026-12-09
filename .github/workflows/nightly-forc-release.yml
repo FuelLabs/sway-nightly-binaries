@@ -72,12 +72,12 @@ jobs:
             arch: arm64
             svm_target_platform: linux-aarch64
             cross_image: aarch64-linux-gnu
-          - os: macos-14
+          - os: macos-latest
             platform: darwin
             target: x86_64-apple-darwin
             arch: amd64
             svm_target_platform: macosx-amd64
-          - os: macos-14
+          - os: macos-latest
             platform: darwin
             target: aarch64-apple-darwin
             arch: arm64
